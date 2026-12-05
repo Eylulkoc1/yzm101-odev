@@ -34,3 +34,14 @@ BİTİR
 3. Akış Şeması (Flowchart)
 
 ![Akis Semasi](akis_semasi.png)
+
+
+4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
+
+• Akış Şeması Aracı: (draw.io)
+
+• Kısa Değerlendirme: Yerel dosyayla GitHub arasında yapılan değişiklikleri eşitleme ve görseli doğru yerleştirme kısımlarında zorlandım.Süreci doğru tamamlayıp bilgileri güncelledim.
+
+5. https://github.com/Eylulkoc1/yzm101-odev
+
+
